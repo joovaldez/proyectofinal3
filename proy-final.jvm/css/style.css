@@ -1,0 +1,106 @@
+:root {
+  --color-fondo: #defff2;
+  --fuente: Georgia;
+  --color-h1: #ff8cc6;
+  --color-h2: #7c90db;
+}
+
+body {
+  background-color: var(--color-fondo);
+  font-family: var(--fuente);
+}
+
+.titulo {
+  display: flex;
+  flex-direction: center;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+#tituloo {
+  height: 300px;
+  width: 100%;
+}
+
+footer {
+  display: flex;
+  flex-direction: center;
+  align-items: center;
+  justify-content: center;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 150px;
+}
+
+nav {
+  display: flex;
+  flex-direction: center;
+  align-items: center;
+  justify-content: center;
+}
+
+a {
+  text-decoration: none;
+  margin-right: 20px;
+}
+
+.productos {
+  display: flex;
+  flex-direction: center;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  width: 100%;
+}
+
+h1 {
+  color: var(--color-h1);
+  
+}
+
+h2 {
+  color: var(--color-h2);
+}
+
+.libros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  justify-content:center;
+  padding: 32px;
+  height: 400px;
+  align-items: center;
+
+}
+
+
+.marcadores{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  justify-content:center;
+  padding: 32px;
+  height: 400px;
+  align-items: center;
+}
+
+.libro {
+ height: 500px ;
+ width: 400px; 
+  border: 2px solid #ff8cc6;
+
+
+}
+.marcador{
+   height: 400px ;
+ width: 400px; 
+      border: 2px solid #ff8cc6;
+
+
+}
